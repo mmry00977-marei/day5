@@ -1,0 +1,27 @@
+
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmry00977-marei/task3.day.git"
+  },
+
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mmry00977-marei/task3.day/issues"
+  },
+  "homepage": "https://github.com/mmry00977-marei/task3.day#readme"
+  
+}
